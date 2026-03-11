@@ -20,20 +20,6 @@ struct GitHubUser: Codable {
 }
 
 
-func fetchUser (userName: String) async throws -> GitHubUser {
-    let urlString = "https://api.github.com/users/\(userName)"
-    guard let url = URL(string: urlString) else {
-        throw URLError(.badURL)
-    }
-    
-    let (data, response) = try await URLSession.shared.data(from: url)
-   
-    guard let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode == 200 else {
-        throw URLError(.badServerResponse)
-    }
-    
-    return try JSONDecoder().decode(GitHubUser.self, from: data )
-}
 
 
 //func fetchUser(userName: String, completion: @escaping (Result<GitHubUser, Error>) -> Void) {
