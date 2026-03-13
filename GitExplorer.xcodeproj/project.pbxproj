@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		641DC0EC2F5F463C006EA129 /* ConcurrencyPractice.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ConcurrencyPractice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		641DC0EC2F5F463C006EA129 /* GitExplorer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GitExplorer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,7 +40,7 @@
 		641DC0ED2F5F463C006EA129 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				641DC0EC2F5F463C006EA129 /* ConcurrencyPractice.app */,
+				641DC0EC2F5F463C006EA129 /* GitExplorer.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		641DC0EB2F5F463C006EA129 /* ConcurrencyPractice */ = {
+		641DC0EB2F5F463C006EA129 /* GitExplorer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 641DC0F72F5F463E006EA129 /* Build configuration list for PBXNativeTarget "ConcurrencyPractice" */;
+			buildConfigurationList = 641DC0F72F5F463E006EA129 /* Build configuration list for PBXNativeTarget "GitExplorer" */;
 			buildPhases = (
 				641DC0E82F5F463C006EA129 /* Sources */,
 				641DC0E92F5F463C006EA129 /* Frameworks */,
@@ -63,11 +63,11 @@
 			fileSystemSynchronizedGroups = (
 				641DC0EE2F5F463C006EA129 /* ConcurrencyPractice */,
 			);
-			name = ConcurrencyPractice;
+			name = GitExplorer;
 			packageProductDependencies = (
 			);
 			productName = ConcurrencyPractice;
-			productReference = 641DC0EC2F5F463C006EA129 /* ConcurrencyPractice.app */;
+			productReference = 641DC0EC2F5F463C006EA129 /* GitExplorer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 641DC0E72F5F463C006EA129 /* Build configuration list for PBXProject "ConcurrencyPractice" */;
+			buildConfigurationList = 641DC0E72F5F463C006EA129 /* Build configuration list for PBXProject "GitExplorer" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				641DC0EB2F5F463C006EA129 /* ConcurrencyPractice */,
+				641DC0EB2F5F463C006EA129 /* GitExplorer */,
 			);
 		};
 /* End PBXProject section */
@@ -326,7 +326,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		641DC0E72F5F463C006EA129 /* Build configuration list for PBXProject "ConcurrencyPractice" */ = {
+		641DC0E72F5F463C006EA129 /* Build configuration list for PBXProject "GitExplorer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				641DC0F52F5F463E006EA129 /* Debug */,
@@ -335,7 +335,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		641DC0F72F5F463E006EA129 /* Build configuration list for PBXNativeTarget "ConcurrencyPractice" */ = {
+		641DC0F72F5F463E006EA129 /* Build configuration list for PBXNativeTarget "GitExplorer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				641DC0F82F5F463E006EA129 /* Debug */,
